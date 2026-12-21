@@ -3,16 +3,16 @@ module github.com/hieblmi/go-host-lnaddr
 go 1.27.5
 
 require (
-	github.com/BurntSushi/toml v1.3.2
+	github.com/BurntSushi/toml v1.6.0
 	github.com/MadAppGang/httplog v1.3.0
 	github.com/btcsuite/btclog v1.0.0
 	github.com/btcsuite/btclog/v2 v2.0.1-0.20250728225537-6090e87c6c5b
 	github.com/btcsuite/btcutil v0.0.0-20190425235716-9e5f4b9a998d
 	github.com/go-telegram-bot-api/telegram-bot-api v4.6.4+incompatible
 	github.com/lightningnetwork/lnd v0.22.0-beta
-	github.com/nbd-wtf/go-nostr v0.51.12
+	github.com/nbd-wtf/go-nostr v0.52.3
 	github.com/skip2/go-qrcode v0.0.0-20200617195104-da1b6568686e
-	google.golang.org/grpc v1.83.1
+	google.golang.org/grpc v1.83.2
 	gopkg.in/macaroon.v2 v2.1.0
 )
 
