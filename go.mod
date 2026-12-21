@@ -1,6 +1,6 @@
 module github.com/hieblmi/go-host-lnaddr
 
-go 1.24.6
+go 1.27.5
 
 require (
 	github.com/BurntSushi/toml v1.3.2
